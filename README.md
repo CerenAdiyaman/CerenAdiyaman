@@ -97,22 +97,7 @@ I work on AI agents, computer vision, backend development and cloud infrastructu
 
 ---
 
-<!-- ═════════════════════════════════════════════════════════════════ -->
-<!--                           ✦  ACTIVITY  ✦                         -->
-<!-- ═════════════════════════════════════════════════════════════════ -->
 
-## `04` — activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=CerenAdiyaman&hide_border=true&bg_color=00000000&title_color=E63946&color=C9D1D9&line=E63946&point=FFFFFF&area=true&area_color=1B3A6B" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CerenAdiyaman&hide_border=true&bg_color=00000000&title_color=1B3A6B&color=1B3A6B&line=E63946&point=1B3A6B&area=true&area_color=1B3A6B" alt="Contribution graph" width="92%" />
-</picture>
-
-</div>
-
----
 
 <!-- ═════════════════════════════════════════════════════════════════ -->
 <!--                            ✦  FOOTER  ✦                          -->
